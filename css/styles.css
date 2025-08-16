@@ -16,7 +16,7 @@ input {
     outline: none;
 }
 
-button {
+#changeMe {
     background: #ff4da6;
     color: white;
     border: none;
@@ -47,5 +47,24 @@ ol {
     justify-content: space-between;
     align-items: center;
 }
+svg{
+    width: 20px;
+    height: 20px;
+}
+#deleteIcon, #doneIcon{
+    background-color: white;
+    border: none;
+    cursor: pointer;
+}
 
+.merge{
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+.done {
+    text-decoration: line-through;
+    opacity: 0.6; /* اختياري */
+}
 
